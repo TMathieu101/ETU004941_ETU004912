@@ -22,8 +22,8 @@
 | Étudiant 2 : numéro étudiant | 4941 |
 | Étudiant 2 : user Git | Thony69-rakoto |
 | SGBD choisi (MySQL ou PostgreSQL) | Mysql|
-| Lien du dépôt Git | |
-| Date de dernière mise à jour | |
+| Lien du dépôt Git | https://github.com/TMathieu101/ETU004941_ETU004912/ |
+| Date de dernière mise à jour | 14 / 12 / 2026 |
 
 ## Avancement global
 
