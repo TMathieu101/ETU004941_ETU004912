@@ -24,12 +24,13 @@ return [
     'database' => [
         // sqlite (default — works after create-project with no MySQL)
         // or mysql. Empty string disables DB registration and post/demo routes.
-        'driver' => 'sqlite',
-        'host' => 'localhost',
-        'dbname' => '',
-        'user' => '',
+        'driver' => 'mysql',
+        'host' => '127.0.0.1',
+        'dbname' => 'moto',
+        'user' => 'root',
         'password' => '',
-        'file_path' => __DIR__ . '/../../database.sqlite',
+        // 'file_path' => __DIR__ . '/../../database.sqlite',
+        'file_path' => '',
         'charset' => 'utf8mb4',
     ],
     'session' => [

@@ -1,0 +1,2 @@
+CREATE DATABASE IF NOT EXISTS moto;
+USE moto;
