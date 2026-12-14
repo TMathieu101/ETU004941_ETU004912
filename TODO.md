@@ -15,12 +15,12 @@
 
 | Champ | Valeur |
 |---|---|
-| Étudiant 1 :  nom, prénom|RASOANAIVO Toni Mathieu |
+| Étudiant 1 :  nom, prénom| RASOANAIVO Toni Mathieu |
 | Étudiant 1 :  numéro étudiant |4912 |
-| Étudiant 1 :   user Git |TMathieu101|
+| Étudiant 1 :   user Git | TMathieu101|
 | Étudiant 2 : nom, prénom | RAKOTOARINOSY Fanilomiarinjiva Robinson Sylvain Anthony|
-| Étudiant 2 : numéro étudiant |4941 |
-| Étudiant 2 : user Git |Thony69-rakoto |
+| Étudiant 2 : numéro étudiant | 4941 |
+| Étudiant 2 : user Git | Thony69-rakoto |
 | SGBD choisi (MySQL ou PostgreSQL) | Mysql|
 | Lien du dépôt Git | |
 | Date de dernière mise à jour | |
